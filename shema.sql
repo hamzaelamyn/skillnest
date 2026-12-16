@@ -19,7 +19,7 @@ CREATE TABLE IF NOT EXISTS courses (
     formateur VARCHAR(100) NOT NULL,
     niveau VARCHAR(48) DEFAULT "debutant" CHECK (niveau IN ("debutant", "intermediaire", "avance")),
     langue VARCHAR(48) DEFAULT "fr" CHECK (langue IN ("fr", "ar", "en")),
-    hours INT  DEFAULT 0 CHECK (hours > 0),
+    hours INT DEFAULT 0 CHECK (hours >= 0),
     CONSTRAINT custom_rules
         FOREIGN KEY (category_id) 
         REFERENCES categories(id)
