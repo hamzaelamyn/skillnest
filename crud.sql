@@ -2,7 +2,7 @@ USE skillnest_db;
 
 INSERT INTO courses (category_id, titre, description, formateur, niveau, langue, hours, prix, note, members) VALUES (1, 'TypeScript for Frontend Engineers', 'Static typing, generics, interfaces, and safe refactoring in web apps.', 'Youssef El Mansouri', 'debutant', 'en', 16, 49.00, 0.0, 0);
 
-UPDATE courses SET status='publie', date_publication=NOW WHERE formateur='Youssef El Mansouri';
+UPDATE courses SET status='publie', date_publication=NOW() WHERE formateur='Youssef El Mansouri';
 
 UPDATE courses SET members = members + 1 WHERE id = 1;
 
