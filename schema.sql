@@ -33,3 +33,6 @@ ADD COLUMN note DECIMAL(2,1) DEFAULT 0.0 CHECK (note >= 0 AND note <= 5),
 ADD COLUMN members INT DEFAULT 0 CHECK (members >= 0),
 ADD COLUMN status VARCHAR(48) DEFAULT 'brouillon' CHECK (status IN ('brouillon', 'publie')),
 ADD COLUMN date_publication DATE DEFAULT NULL;
+
+DESCRIBE categories;
+DESCRIBE courses;
